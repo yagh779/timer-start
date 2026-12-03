@@ -1,12 +1,14 @@
 # 片刻 (Timer)
 
+English | [简体中文](README.zh.md)
+
 An offline countdown timer for Android, inspired by pomodoro workflows. Built with Kotlin
 Multiplatform and Jetpack Compose, with the entire UI implemented strictly on the
 [Miuix](https://github.com/compose-miuix-ui/miuix) design framework.
 
 ## Features
 
-- Countdown with hour / minute / second input (range 1s–23:59:59, 24-hour sliders).
+- Countdown with hour / minute / second three-column wheel pickers (range 1s–23:59:59, 24-hour clock).
 - Multiple alert points per timer (up to 10), each with a "remaining" or "elapsed" basis and its
   own ring duration.
 - Ring modes: notification, sound, vibration (at least one required).
@@ -16,6 +18,7 @@ Multiplatform and Jetpack Compose, with the entire UI implemented strictly on th
 - Theme: follow system / light / dark, plus default ring settings.
 - Exact alarms, foreground alert playback, and re-scheduling after reboot.
 - Self-drawn adaptive launcher icon.
+- Recent finished records can be deleted; template deletion is supported.
 
 ## Tech stack
 
@@ -35,6 +38,9 @@ export JAVA_HOME="<path-to-jdk-21-or-newer>"
 ```
 
 The debug APK is produced at `app/build/outputs/apk/debug/app-debug.apk`.
+
+Signed release builds are produced by the GitHub Actions workflow
+`.github/workflows/android-release.yml`; tagging `v*` publishes a GitHub Release.
 
 ## Modules
 

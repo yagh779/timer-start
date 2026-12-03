@@ -1,11 +1,13 @@
 # 片刻 (Timer)
 
+[English](README.md) | 简体中文
+
 一款离线倒计时计时器，灵感来自番茄钟工作流。使用 Kotlin Multiplatform 与 Jetpack Compose 构建，
 全部界面严格遵循 [Miuix](https://github.com/compose-miuix-ui/miuix) 设计框架。
 
 ## 功能
 
-- 支持时 / 分 / 秒输入的倒计时（范围 1 秒–23:59:59，24 小时制滑块）。
+- 支持时 / 分 / 秒三列滚轮输入的倒计时（范围 1 秒–23:59:59，24 小时制）。
 - 每个计时可配置多个提醒点（最多 10 个），每个提醒点可选「距结束剩余」或「开始后已过」基准，
   并可单独设置响铃时长。
 - 提醒方式：通知、铃声、震动（至少启用一种）。
@@ -15,6 +17,7 @@
 - 主题：跟随系统 / 浅色 / 深色，并可设置默认提醒方式与默认响铃时长。
 - 精确闹钟、前台提醒播放，以及设备重启后自动重新调度。
 - 自绘自适应启动图标。
+- 最近完成记录可删除，模板可删除。
 
 ## 技术栈
 
@@ -34,6 +37,9 @@ export JAVA_HOME="<JDK 21 或更高版本的路径>"
 ```
 
 调试 APK 输出于 `app/build/outputs/apk/debug/app-debug.apk`。
+
+签名 Release 包由 GitHub Actions 工作流 `.github/workflows/android-release.yml` 构建；
+推送 `v*` 标签会发布 GitHub Release。
 
 ## 模块划分
 
