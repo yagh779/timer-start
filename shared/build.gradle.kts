@@ -6,11 +6,13 @@ plugins {
     alias(libs.plugins.kotlinSerialization)
 }
 
+val compileSdkVersion = System.getenv("COMPILE_SDK")?.toIntOrNull() ?: 37
+
 kotlin {
     android {
         androidResources.enable = true
         compileSdk {
-            version = release(37) {
+            version = release(compileSdkVersion) {
                 minorApiLevel = 0
             }
         }

@@ -29,10 +29,13 @@ val releaseSigningReady = releaseStoreFile?.exists() == true &&
     !releaseKeyAlias.isNullOrBlank() &&
     !releaseKeyPassword.isNullOrBlank()
 
+val compileSdkVersion = System.getenv("COMPILE_SDK")?.toIntOrNull() ?: 37
+val targetSdkVersion = System.getenv("TARGET_SDK")?.toIntOrNull() ?: 37
+
 android {
     namespace = "com.timer.start"
     compileSdk {
-        version = release(37) {
+        version = release(compileSdkVersion) {
             minorApiLevel = 0
         }
     }
@@ -40,7 +43,7 @@ android {
     defaultConfig {
         applicationId = "com.timer.start"
         minSdk = 28
-        targetSdk = 37
+        targetSdk = targetSdkVersion
         versionCode = 1
         versionName = "1.0.0"
 
