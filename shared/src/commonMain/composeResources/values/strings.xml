@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">片刻</string>
+
+    <!-- Navigation / shell -->
+    <string name="tab_home">首页</string>
+    <string name="tab_templates">模板</string>
+    <string name="tab_settings">设置</string>
+
+    <!-- Common actions -->
+    <string name="action_start">开始</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_delete">删除</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save">保存</string>
+    <string name="action_save_start">保存并开始</string>
+    <string name="action_save_template">保存为模板</string>
+    <string name="action_add">添加</string>
+    <string name="action_done">完成</string>
+    <string name="action_stop">停止</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_resume">继续</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_more">更多</string>
+
+    <!-- Home -->
+    <string name="home_running">进行中</string>
+    <string name="home_empty_running">暂无进行中的计时</string>
+    <string name="home_new_timer">新建计时</string>
+    <string name="home_quick_start">快捷开始</string>
+    <string name="home_no_templates">暂无模板，先创建一个吧</string>
+
+    <!-- Editor -->
+    <string name="editor_title_new">新建计时</string>
+    <string name="editor_title_edit">编辑模板</string>
+    <string name="editor_name_label">名称（即标签）</string>
+    <string name="editor_name_placeholder">计时名称</string>
+    <string name="editor_duration_label">时长</string>
+    <string name="editor_hour">时</string>
+    <string name="editor_minute">分</string>
+    <string name="editor_second">秒</string>
+    <string name="editor_alerts_label">提醒点</string>
+    <string name="editor_add_alert">添加提醒点</string>
+    <string name="editor_no_alerts">暂无提醒点</string>
+    <string name="editor_alert_basis">提醒基准</string>
+    <string name="editor_basis_remaining">距结束剩余</string>
+    <string name="editor_basis_elapsed">开始后已过</string>
+    <string name="editor_alert_offset">提醒时间</string>
+    <string name="editor_alert_ring">响铃时长</string>
+    <string name="editor_alert_label">备注</string>
+    <string name="editor_alert_label_placeholder">可选备注</string>
+    <string name="editor_tags_label">标签</string>
+    <string name="editor_add_tag">添加标签</string>
+    <string name="editor_tag_placeholder">标签名</string>
+    <string name="editor_ring_mode_label">提醒方式</string>
+    <string name="editor_ring_notification">通知</string>
+    <string name="editor_ring_sound">铃声</string>
+    <string name="editor_ring_vibration">震动</string>
+    <string name="editor_ring_duration_label">响铃时长</string>
+
+    <!-- Validation errors -->
+    <string name="error_duration_out_of_range">时长需在 1 秒到 23:59:59 之间</string>
+    <string name="error_alert_out_of_range">提醒点时间超出范围</string>
+    <string name="error_alert_ring_exceeds">响铃时长不能超过该提醒点到结束的剩余时长</string>
+    <string name="error_alert_overlap">提醒点时间过于接近，至少间隔 1 秒</string>
+    <string name="error_ring_mode_required">请至少选择一种提醒方式</string>
+    <string name="error_name_too_long">名称不能超过 30 字</string>
+    <string name="error_template_name_exists">该名称已被其他模板使用，请换一个名称</string>
+    <string name="error_tag_too_long">单个标签不能超过 12 字</string>
+    <string name="error_too_many_tags">每个计时只能有 1 个标签</string>
+    <string name="error_too_many_alerts">提醒点最多 10 个</string>
+    <string name="error_parallel_limit">最多同时进行 5 个计时</string>
+
+    <!-- Timer detail -->
+    <string name="timer_title">计时</string>
+    <string name="timer_remaining">剩余时间</string>
+    <string name="timer_status_running">进行中</string>
+    <string name="timer_status_paused">已暂停</string>
+    <string name="timer_status_finished">已结束</string>
+    <string name="timer_status_cancelled">已取消</string>
+    <string name="timer_alerts_title">提醒点</string>
+    <string name="timer_no_alerts">无提醒点</string>
+
+    <!-- Alert -->
+    <string name="alert_finished_title">计时结束</string>
+    <string name="alert_reminder_title">提醒</string>
+    <string name="alert_stop">停止</string>
+
+    <!-- Templates -->
+    <string name="templates_title">模板</string>
+    <string name="templates_empty">暂无模板</string>
+    <string name="templates_alert_count">%1$d 个提醒点</string>
+    <string name="templates_filter_all">全部</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="settings_theme">主题</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_light">浅色</string>
+    <string name="settings_theme_dark">深色</string>
+    <string name="settings_default_ring">默认提醒方式</string>
+    <string name="settings_default_ring_duration">默认响铃时长</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_data_clear">清除所有数据</string>
+    <string name="settings_data_clear_confirm">确定要清除所有模板与计时数据吗？</string>
+
+    <!-- About -->
+    <string name="about_title">关于</string>
+    <string name="about_version">版本 %1$s</string>
+    <string name="about_description">一个简洁的本地离线计时器，支持多提醒点、多计时并行与模板复用。</string>
+    <string name="about_licenses">开源许可</string>
+    <string name="about_license_body">界面基于 Miuix 设计体系，使用 Jetpack Compose 构建。</string>
+
+    <!-- Misc -->
+    <string name="common_none">无</string>
+    <string name="common_delete_confirm">确定删除吗？</string>
+    <string name="common_clear">清除</string>
+
+    <!-- Added for detail/home/about -->
+    <string name="home_recent_finished">最近完成</string>
+    <string name="home_end_at">结束于 %1$s</string>
+    <string name="home_template_count">%1$d 个模板</string>
+    <string name="timer_started_at">开始于</string>
+    <string name="timer_ended_at">结束于</string>
+    <string name="timer_total_duration">总时长</string>
+    <string name="template_use">使用</string>
+    <string name="template_new">新建模板</string>
+    <string name="editor_start_now">开始计时</string>
+    <string name="editor_new_template">新建模板</string>
+    <string name="about_privacy_title">隐私</string>
+    <string name="about_privacy">所有数据仅保存在本机，应用不申请联网权限。</string>
+    <string name="about_design">设计</string>
+    <string name="about_design_value">遵循 Miuix 设计规范</string>
+    <string name="editor_duration_hint">可分别设置时、分、秒</string>
+    <string name="timer_progress">已完成 %1$d</string>
+    <string name="notification_disabled_title">通知已关闭</string>
+    <string name="notification_disabled_message">到点时可能收不到提醒通知，请开启通知权限。</string>
+    <string name="notification_open_settings">去开启</string>
+</resources>

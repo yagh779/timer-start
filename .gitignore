@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# Debug signing material
+.debug/
+
+# Logs and caches
+*.log
+.cache/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+
+# Release signing material
+.keys/
+release.keystore
+keystore.properties
